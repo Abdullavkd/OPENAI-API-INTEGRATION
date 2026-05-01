@@ -21,9 +21,7 @@ app.use(express.json());
 // }));
 app.use(morgan('dev'));
 
-const openAI = new OpenAI({
-    apiKey: process.env.HF_API_KEY,
-});
+
 
 connectDB();
 
